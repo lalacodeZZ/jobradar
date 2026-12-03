@@ -1,0 +1,25 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: jobradar
+  mail:
+    host: ${SMTP_HOST:smtp.gmail.com}
+    port: ${SMTP_PORT:587}
+    username: ${SMTP_USER:}
+    password: ${SMTP_PASS:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+jobradar:
+  mail:
+    from: ${SMTP_FROM:${SMTP_USER:alerts@jobradar.in}}
+  alerts:
+    daily-cron: "0 30 8 * * *"
+    weekly-cron: "0 30 8 * * MON"
+    timezone: "Asia/Kolkata"

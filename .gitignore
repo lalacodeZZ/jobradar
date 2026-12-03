@@ -1,0 +1,10 @@
+target/
+.mvn/
+*.jar
+*.log
+.DS_Store
+.env*
+!.env.example
+data/alerts.json
+.idea/
+*.iml

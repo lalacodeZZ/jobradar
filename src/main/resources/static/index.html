@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JobRadar — India Tech &amp; Startup Job Alerts</title>
+    <meta
+      name="description"
+      content="Minimalist job recommendation and email alert platform for India-located companies and startups."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="terminal" id="terminal-window" aria-label="JobRadar terminal signup">
+        <div class="titlebar">
+          <div class="dots" aria-hidden="true">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <div class="title">jobradar.in - zsh - 80 × 24</div>
+          <div></div>
+        </div>
+
+        <div class="terminal-body" id="terminal-body">
+          <div id="prompt-view" class="stack">
+            <div>
+              <div>Welcome to jobradar.in</div>
+              <div class="muted tabular" id="last-updated">Last updated: Loading...</div>
+            </div>
+
+            <div>
+              <div>
+                Found <strong id="internship-count">0</strong> India tech internships from
+                <button type="button" class="link-btn" id="open-internships">India-Internships-2026</button>
+              </div>
+              <div>
+                Found <strong id="fulltime-count">0</strong> new-grad tech jobs from
+                <button type="button" class="link-btn" id="open-fulltime">India-Tech-Positions</button>
+              </div>
+            </div>
+
+            <div>
+              Sign-up below to receive updates when new internships/jobs are added
+            </div>
+
+            <div id="conversation" class="stack"></div>
+
+            <form id="cli-form" class="prompt-form" autocomplete="off">
+              <div class="prompt-row">
+                <label for="cli-input" class="prompt-label">user@jobradar.in ~ %</label>
+                <input
+                  id="cli-input"
+                  type="text"
+                  class="cli-input"
+                  placeholder='type "internship" or "grad"'
+                  aria-label="Terminal input"
+                />
+              </div>
+              <div id="cli-error" class="error-text" role="alert" hidden></div>
+              <div id="cli-status" class="muted small" hidden>
+                saving alert &amp; preparing India startup digest...
+              </div>
+            </form>
+
+            <div id="done-block" class="stack" hidden></div>
+          </div>
+
+          <div id="list-view" class="stack" hidden>
+            <div class="list-header">
+              <strong id="list-title">India Jobs</strong>
+              <button type="button" class="link-btn small" id="back-to-signup">&larr; back to sign-up</button>
+            </div>
+            <ul id="jobs-list" class="jobs-list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
